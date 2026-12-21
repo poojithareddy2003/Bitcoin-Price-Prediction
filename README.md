@@ -76,6 +76,32 @@ The application uses `bitcoin_price_training.csv`. Keep the CSV file in the same
 - Dataset and background image paths are relative to the project folder, so the app can locate these files when the repository is cloned.
 - The login/register state is maintained in Streamlit session state; it is a demonstration interface, not a production authentication system.
 
+## Screenshots
+
+### Application Screenshots
+
+![Screenshot 48](Screenshot%20(48).png)
+
+![Screenshot 49](Screenshot%20(49).png)
+
+![Screenshot 50](Screenshot%20(50).png)
+
+![Screenshot 51](Screenshot%20(51).png)
+
+![Screenshot 52](Screenshot%20(52).png)
+
+![Screenshot 53](Screenshot%20(53).png)
+
+![Screenshot 56](Screenshot%20(56).png)
+
+![Screenshot 57](Screenshot%20(57).png)
+
+![Screenshot 58](Screenshot%20(58).png)
+
+![Screenshot 59](Screenshot%20(59).png)
+
+![Screenshot 60](Screenshot%20(60).png)
+
 ## Author
 
 Karri Venkata Poojitha
