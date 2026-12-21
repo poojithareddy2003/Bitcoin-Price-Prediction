@@ -29,7 +29,6 @@ The application loads historical Bitcoin market data, prepares numerical feature
 
 - `app.py` — Streamlit application
 - `bitcoin_price_training.csv` — historical training dataset
-- `bitcoin_price_prediction.ipynb` — Jupyter Notebook
 - `firstim.jpg`, `bitcn.jpg` — application background images
 - `requirements.txt` — Python dependencies
 
@@ -74,7 +73,7 @@ The application uses `bitcoin_price_training.csv`. Keep the CSV file in the same
 
 - Live price information requires an internet connection and depends on the availability of the external APIs.
 - Model results depend on the dataset and train/test split.
-- The current application code may contain a computer-specific absolute dataset or image path. For use on another computer, update those paths to relative paths pointing to the files in this repository.
+- Dataset and background image paths are relative to the project folder, so the app can locate these files when the repository is cloned.
 - The login/register state is maintained in Streamlit session state; it is a demonstration interface, not a production authentication system.
 
 ## Author
