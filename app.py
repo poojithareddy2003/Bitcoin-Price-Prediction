@@ -14,7 +14,10 @@ if 'users' not in st.session_state:
 if 'logged_in' not in st.session_state:
     st.session_state.logged_in = False
 
-FILE_PATH = r"C:\Users\HP\Desktop\bitcoin - Copy\bitcoin\bitcoin_price_training.csv"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+FILE_PATH = os.path.join(BASE_DIR, "bitcoin_price_training.csv")
+REGISTER_BACKGROUND = os.path.join(BASE_DIR, "firstim.jpg")
+MAIN_BACKGROUND = os.path.join(BASE_DIR, "bitcn.jpg")
 
 @st.cache_data
 def load_data():
@@ -90,7 +93,7 @@ def set_background(image_path):
         st.error("❌ Background image not found! Check the file path.")
 
 def register_page():
-    set_background(r"C:\Users\HP\Desktop\bitcoin - Copy\bitcoin\firstim.jpg")
+    set_background(REGISTER_BACKGROUND)
     st.title("Bitcoin Price Prediction")
     name = st.text_input("Full Name")
     username = st.text_input("Username")
@@ -109,7 +112,7 @@ def main_page():
         register_page()
         return
 
-    set_background(r"C:\Users\HP\Desktop\bitcoin - Copy\bitcoin\bitcn.jpg")
+    set_background(MAIN_BACKGROUND)
     st.sidebar.markdown("<h1 style='color: pink;'>Welcome To Bitcoin Price Prediction</h1>", unsafe_allow_html=True)
 
     choice = st.sidebar.radio("Go to", ["Dataset", "Graph", "Prediction", "Model Performance", "Live Prediction"])
